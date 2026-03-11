@@ -1,0 +1,33 @@
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #8ab6e5;
+    margin: auto;
+    padding: 20px;
+}
+.form{
+    width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+    border: 2px solid #1838d5;
+    border-radius: 5px;
+    margin-top: 20px;
+    background-color: aliceblue;
+}
+.form-control{
+    margin-bottom: 15px;
+}
+
+.btn{
+    width: 100%;
+    margin-top: 15px;
+}
+
+.table{
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 20px;
+    border-collapse: collapse;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
